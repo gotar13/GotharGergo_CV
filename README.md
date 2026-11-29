@@ -32,7 +32,7 @@ Budapest, Hungary · [gothargergo6@gmail.com](mailto:gothargergo6@gmail.com) · 
 
 ## Technical Skills
 
-- **Languages:** C/C++, JavaScript, Python, Java, SQL
+- **Languages:** C/C++, JavaScript, Python, Java
 - **Backend & Databases:** Node.js, Express, MySQL, OracleSQL, MongoDB, JWT
 - **DevOps & Systems:** Docker, AWS, Linux, ROS 2, Git, GitHub
 - **Frontend & Tools:** React, HTML, CSS, Figma
